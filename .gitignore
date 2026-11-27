@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# KAMP 포털 원본 (scripts/fetch_external.md 참고)
+data/external/kamp_raw/
+
+outputs/last_run.md

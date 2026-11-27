@@ -1,0 +1,45 @@
+{
+ "venn_abers_mean_width": 0.036771052262385265,
+ "venn_abers_max_width": 0.95,
+ "wide_interval": 0.1,
+ "forward_shots": 38,
+ "forward_wide_shots": 2,
+ "forward_fail_shots": 7,
+ "forward_wide_fail_shots": 2,
+ "forward_mean_pred": 0.06816356594970178,
+ "forward_base_rate": 0.18421052631578946,
+ "reliability": [
+  {
+   "bin": "[0.02,0.05)",
+   "n": 33,
+   "mean_pred": 0.047980223461228357,
+   "observed": 0.09090909090909091
+  },
+  {
+   "bin": "[0.05,0.10)",
+   "n": 3,
+   "mean_pred": 0.09523809523809523,
+   "observed": 0.6666666666666666
+  },
+  {
+   "bin": "[0.20,0.50)",
+   "n": 1,
+   "mean_pred": 0.20833333333333334,
+   "observed": 1.0
+  },
+  {
+   "bin": "[0.50,1.00)",
+   "n": 1,
+   "mean_pred": 0.5128205128205129,
+   "observed": 1.0
+  }
+ ],
+ "auc_ci95": [
+  0.7926267281105991,
+  1.0
+ ],
+ "ap_ci95": [
+  0.5988463718820861,
+  1.0
+ ]
+}

@@ -1,0 +1,9 @@
+﻿reading,mean_abs_shap,family
+Plasticizing_Position,0.6586702897263668,other
+Clamp_Close_Time,0.5613976660707815,other
+Max_Switch_Over_Pressure,0.4785038305694344,fill/pack
+Barrel_Temperature_4,0.4082195308061557,temperature
+Barrel_Temperature_5,0.3630078037398317,temperature
+Barrel_Temperature_3,0.31762013758727436,temperature
+Barrel_Temperature_6,0.23603694695158897,temperature
+Max_Injection_Speed,0.2127825164667104,fill/pack

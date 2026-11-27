@@ -1,0 +1,9 @@
+﻿reading,mean_abs_shap,family
+Barrel_Temperature_3,0.7319914613639555,temperature
+Barrel_Temperature_5,0.605916438605659,temperature
+Hopper_Temperature,0.44748338761188666,temperature
+Plasticizing_Time,0.3996356160516812,other
+Barrel_Temperature_4,0.39427553390615017,temperature
+Average_Back_Pressure,0.3677936827729132,other
+Mold_Temperature_3,0.2704005078943111,temperature
+Cycle_Time,0.25842281181495896,other

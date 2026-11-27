@@ -1,0 +1,69 @@
+{
+ "intercept": -6.964920071200345,
+ "weights": {
+  "ew_Filling_Time": 0.024,
+  "ew_Injection_Time": 0.02,
+  "ew_Max_Injection_Speed": 0.118,
+  "ew_Max_Back_Pressure": 0.0,
+  "ew_Average_Back_Pressure": 0.0,
+  "ew_Cushion_Position": 0.0,
+  "ew_Max_Switch_Over_Pressure": 0.0,
+  "ew_Max_Injection_Pressure": 0.0,
+  "ew_Plasticizing_Time": 0.0,
+  "ew_Cycle_Time": 0.0,
+  "ew_Clamp_Close_Time": 0.0,
+  "ew_Plasticizing_Position": 0.0
+ },
+ "thresholds_MAD": {
+  "ew_Filling_Time": 0.5,
+  "ew_Injection_Time": 0.5,
+  "ew_Max_Injection_Speed": 0.5,
+  "ew_Max_Back_Pressure": 3.17,
+  "ew_Average_Back_Pressure": 20.0,
+  "ew_Cushion_Position": 4.82,
+  "ew_Max_Switch_Over_Pressure": 20.0,
+  "ew_Max_Injection_Pressure": 9.78,
+  "ew_Plasticizing_Time": 20.0,
+  "ew_Cycle_Time": 20.0,
+  "ew_Clamp_Close_Time": 2.61,
+  "ew_Plasticizing_Position": 20.0
+ },
+ "context": {
+  "log_gap": -0.0,
+  "pos": -0.004,
+  "log_zmax": 1.009,
+  "log_zmean": 0.004
+ },
+ "cavity_bias": {
+  "cn7-LH": -12.0,
+  "cn7-RH": -4.2701974165221195,
+  "rg3-LH": -12.0,
+  "rg3-RH": -3.1686238997801945
+ },
+ "cavity_context": {
+  "cn7-LH": {
+   "log_gap": -0.0,
+   "pos": -0.0,
+   "log_zmax": -0.0,
+   "log_zmean": -0.0
+  },
+  "cn7-RH": {
+   "log_gap": -0.001,
+   "pos": -0.005,
+   "log_zmax": 0.003,
+   "log_zmean": 0.0
+  },
+  "rg3-LH": {
+   "log_gap": -0.0,
+   "pos": -0.0,
+   "log_zmax": -0.0,
+   "log_zmean": -0.0
+  },
+  "rg3-RH": {
+   "log_gap": -0.004,
+   "pos": -0.004,
+   "log_zmax": 0.0,
+   "log_zmean": 0.001
+  }
+ }
+}

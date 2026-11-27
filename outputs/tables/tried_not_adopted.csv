@@ -1,0 +1,11 @@
+model,features,cn7_day_auc,cn7_day_ap,cn7_forward_auc,cn7_forward_ap,rg3_day_auc,rg3_day_ap,rg3_forward_auc,rg3_forward_ap,note
+GRU (L=10 shots; 16 hidden; 3-seed mean),context+deviation+physics,0.727,0.262,0.843,0.474,0.539,0.053,0.359,0.158,"torch dependency conflicts with LightGBM (segfault on macOS); below the hinge model on forward AUC; dropped"
+XGBoost depth2,context+deviation+physics,0.223,0.006,0.622,0.007,0.434,0.047,0.516,0.345,"absolute-level memorisation like RF/LightGBM"
+ExtraTrees depth3,context+deviation+physics,0.366,0.010,0.845,0.081,0.463,0.046,0.521,0.276,
+kNN k=15 (distance),context+deviation+physics,0.497,0.011,0.535,0.006,0.455,0.048,0.350,0.171,
+IsolationForest (label-free),context+deviation+physics,0.822,0.106,0.928,0.140,0.548,0.081,0.512,0.380,
+LOF k=20 (label-free),context+deviation+physics,0.647,0.313,0.935,0.744,0.496,0.061,0.599,0.323,
+One-class SVM nu=0.05 (label-free),context+deviation+physics,0.575,0.158,0.967,0.374,0.536,0.063,0.507,0.223,
+CUSUM k=0.5 on |z| (label-free),deviation,0.270,0.007,0.429,0.004,0.426,0.043,0.535,0.203,"accumulates; fires late and stays high"
+EWMA 0.3 on |z| (label-free),deviation,0.651,0.215,0.942,0.718,0.596,0.070,0.682,0.315,
+z_abs_max (label-free),deviation,0.698,0.122,0.978,0.205,0.525,0.072,0.666,0.530,"kept in the main table as 'deviation score (no labels)'; all rows here use the instant deviation features before the resolution floor and EWMA were added"

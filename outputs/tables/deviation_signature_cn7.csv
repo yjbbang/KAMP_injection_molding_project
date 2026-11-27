@@ -1,0 +1,21 @@
+﻿ts,session,shot_in_session,reason,sides,pause_s,n_deviating,deviating_readings
+2020-10-16 05:21:38,1,24,가스,LH,61.0,0,
+2020-10-16 05:37:29,1,40,가스,RH,59.0,0,
+2020-10-16 05:45:26,1,48,가스,RH,60.0,2,"Max_Switch_Over_Pressure(+3), Plasticizing_Time(+4)"
+2020-10-16 05:47:24,1,50,가스,RH,58.0,1,Cycle_Time(+4)
+2020-10-16 05:48:24,1,51,가스,RH,60.0,1,Cycle_Time(+4)
+2020-10-16 05:49:24,1,52,가스,RH,60.0,0,
+2020-10-16 05:50:25,1,53,가스,RH,61.0,0,
+2020-10-16 05:51:23,1,54,가스,RH,58.0,1,Max_Switch_Over_Pressure(-4)
+2020-10-16 05:52:23,1,55,가스,RH,60.0,0,
+2020-10-16 05:53:23,1,56,가스,RH,60.0,1,Plasticizing_Time(+3)
+2020-10-16 05:54:21,1,57,가스,RH,58.0,2,"Max_Injection_Speed(+3), Plasticizing_Time(+4)"
+2020-10-16 05:55:21,1,58,미성형,LHRH,60.0,6,"Filling_Time(-13), Injection_Time(-13), Max_Injection_Speed(+50), Max_Injection_Pressure(-4), Plasticizing_Time(+4), Cycle_Time(+6)"
+2020-10-16 05:56:22,1,59,"가스,미성형",LHRH,61.0,8,"Filling_Time(-13), Injection_Time(-13), Max_Injection_Speed(+50), Max_Back_Pressure(-5), Average_Back_Pressure(-5), Max_Switch_Over_Pressure(+3), Max_Injection_Pressure(-3), Cycle_Time(-10)"
+2020-10-16 05:57:20,1,60,"가스,미성형",LHRH,58.0,8,"Filling_Time(-13), Injection_Time(-13), Max_Injection_Speed(+35), Max_Back_Pressure(-4), Average_Back_Pressure(-4), Max_Switch_Over_Pressure(+4), Max_Injection_Pressure(-3), Cycle_Time(-8)"
+2020-10-27 00:56:21,4,18,초기허용불량,LHRH,598.0,7,"Filling_Time(+50), Injection_Time(+50), Max_Injection_Speed(-50), Cushion_Position(+19), Max_Switch_Over_Pressure(+50), Max_Injection_Pressure(+50), Plasticizing_Time(-6)"
+2020-10-27 00:59:00,4,19,초기허용불량,LHRH,159.0,10,"Filling_Time(+50), Injection_Time(+50), Max_Injection_Speed(-50), Max_Back_Pressure(+50), Average_Back_Pressure(+50), Cushion_Position(-6), Max_Switch_Over_Pressure(+50), Max_Injection_Pressure(+27), Cycle_Time(+50), Clamp_Close_Time(+6)"
+2020-10-27 01:03:34,4,20,초기허용불량,LHRH,274.0,9,"Filling_Time(+50), Injection_Time(+50), Max_Injection_Speed(-50), Max_Back_Pressure(+28), Average_Back_Pressure(+31), Max_Switch_Over_Pressure(+50), Max_Injection_Pressure(+35), Cycle_Time(+50), Clamp_Close_Time(+6)"
+2020-10-27 01:04:41,4,21,초기허용불량,LHRH,67.0,10,"Filling_Time(+35), Injection_Time(+35), Max_Injection_Speed(-28), Max_Back_Pressure(+50), Average_Back_Pressure(+50), Cushion_Position(-3), Max_Switch_Over_Pressure(+19), Max_Injection_Pressure(+7), Plasticizing_Time(-11), Cycle_Time(+44)"
+2020-10-27 01:05:41,4,22,초기허용불량,LHRH,60.0,6,"Filling_Time(+4), Injection_Time(+7), Max_Injection_Speed(-8), Average_Back_Pressure(+4), Plasticizing_Time(-14), Cycle_Time(-31)"
+2020-11-03 04:44:17,11,247,미성형,LH,58.0,0,
